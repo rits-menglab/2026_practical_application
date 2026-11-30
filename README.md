@@ -15,18 +15,18 @@
 
 [こちらのリンクから](https://colab.research.google.com/drive/1Sgi3Ic3vMp30au0rNjh96KrZP-pFxNHA?usp=sharing)
 
-## 応用実習１
+## 応用実習
 ### cifar10 Competition
 
 [こちらのリンクから](https://github.com/Gucchi3/CIFAR-10-competition)
 
-## 応用実習２
+## 研究体験１
 ### 「齋藤」
 
-## 応用実習３
+## 研究体験２
 ### 「市原」
 
-## 応用実習４
+## 研究体験３
 ### 「山口」
 <br>
 <br>
