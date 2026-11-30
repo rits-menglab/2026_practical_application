@@ -18,6 +18,8 @@
 ## 応用実習１
 ### 「cifar10 Competition」
 
+[こちらのリンクから](https://github.com/Gucchi3/CIFAR-10-competition)
+
 ## 応用実習２
 ### 「齋藤」
 
