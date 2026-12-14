@@ -21,7 +21,6 @@
 [こちらのリンクから](https://github.com/Gucchi3/CIFAR-10-competition)
 
 ## 研究体験１
-### 「齋藤」
 
 [こちらのリンクから](https://colab.research.google.com/drive/1TFxSw6UIFjMbaeqXvuA7-PzVwty_0bYC?usp=sharing)
 
